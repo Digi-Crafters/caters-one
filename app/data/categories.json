@@ -1,0 +1,170 @@
+[
+  {
+    "id": "cat_ind_001",
+    "slug": "big-fat-indian-weddings",
+    "title": "Big Fat Indian Weddings",
+    "description": "Lavish multi-day wedding feasts with traditional and modern Indian cuisine.",
+    "image": "https://images.unsplash.com/photo-1606800052052-a08af7148866?q=80&w=2069&auto=format&fit=crop",
+    "size": "md:col-span-2",
+    "stats": {
+      "capacity": "300 - 3,000+",
+      "style": "Buffet, Live Counters & Plated",
+      "staffRatio": "1:12"
+    },
+    "featured": true
+  },
+  {
+    "id": "cat_ind_002",
+    "slug": "corporate-events",
+    "title": "Corporate Events & Conferences",
+    "description": "Professional catering for meetings, product launches, and corporate celebrations.",
+    "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=2069&auto=format&fit=crop",
+    "size": "md:col-span-1",
+    "stats": {
+      "capacity": "50 - 2,000",
+      "style": "Buffet, Box Meals, Cocktail Snacks",
+      "staffRatio": "1:18"
+    },
+    "featured": true
+  },
+  {
+    "id": "cat_ind_003",
+    "slug": "house-parties",
+    "title": "House Parties & Intimate Gatherings",
+    "description": "Customized menus for birthdays, anniversaries, and private celebrations.",
+    "image": "https://images.unsplash.com/photo-1547573854-74d2a71d0826?q=80&w=2070&auto=format&fit=crop",
+    "size": "md:col-span-1",
+    "stats": {
+      "capacity": "10 - 100",
+      "style": "Home-style Buffet & Live Tawa",
+      "staffRatio": "1:6"
+    },
+    "featured": false
+  },
+  {
+    "id": "cat_ind_004",
+    "slug": "religious-community-events",
+    "title": "Religious & Community Events",
+    "description": "Large-scale vegetarian catering for temples, langars, festivals, and public gatherings.",
+    "image": "https://images.unsplash.com/photo-1623073499818-8c49bdf6f8c4?q=80&w=1632&auto=format&fit=crop",
+    "size": "md:col-span-2",
+    "stats": {
+      "capacity": "500 - 10,000+",
+      "style": "Thali & Community Kitchen",
+      "staffRatio": "1:30"
+    },
+    "featured": false
+  },
+  {
+    "id": "cat_ind_005",
+    "slug": "engagement-receptions",
+    "title": "Engagements & Receptions",
+    "description": "Elegant catering for pre-wedding and post-wedding celebrations.",
+    "image": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=2070&auto=format&fit=crop",
+    "size": "md:col-span-1",
+    "stats": {
+      "capacity": "100 - 800",
+      "style": "Buffet & Live Counters",
+      "staffRatio": "1:14"
+    },
+    "featured": false
+  },
+  {
+    "id": "cat_ind_006",
+    "slug": "luxury-private-dining",
+    "title": "Luxury Private Dining",
+    "description": "Ultra-premium chef-led dining experiences for elite clientele.",
+    "image": "https://images.unsplash.com/photo-1541542684-4e0bfe24c2e2?q=80&w=2070&auto=format&fit=crop",
+    "size": "md:col-span-1",
+    "stats": {
+      "capacity": "6 - 30",
+      "style": "Plated Fine Dining",
+      "staffRatio": "1:3"
+    },
+    "featured": true
+  },
+  {
+    "id": "cat_ind_007",
+    "slug": "school-college-events",
+    "title": "School & College Events",
+    "description": "Safe, hygienic catering for academic functions and student gatherings.",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=2069&auto=format&fit=crop",
+    "size": "md:col-span-1",
+    "stats": {
+      "capacity": "200 - 5,000",
+      "style": "Simple Buffet & Packaged Meals",
+      "staffRatio": "1:25"
+    },
+    "featured": false
+  },
+  {
+    "id": "cat_ind_008",
+    "slug": "industrial-canteens",
+    "title": "Industrial & Office Canteens",
+    "description": "Daily meal services for factories, IT parks, and offices.",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=2069&auto=format&fit=crop",
+    "size": "md:col-span-2",
+    "stats": {
+      "capacity": "100 - 10,000/day",
+      "style": "Fixed Menu Thali",
+      "staffRatio": "1:40"
+    },
+    "featured": false
+  },
+  {
+    "id": "cat_ind_009",
+    "slug": "political-government-events",
+    "title": "Political & Government Events",
+    "description": "High-volume catering with strict compliance and logistics.",
+    "image": "https://images.unsplash.com/photo-1587334207407-deb137a955ba?q=80&w=2069&auto=format&fit=crop",
+    "size": "md:col-span-2",
+    "stats": {
+      "capacity": "1,000 - 50,000+",
+      "style": "Packaged Meals & Thali",
+      "staffRatio": "1:35"
+    },
+    "featured": false
+  },
+  {
+    "id": "cat_ind_010",
+    "slug": "exhibitions-trade-fairs",
+    "title": "Exhibitions & Trade Fairs",
+    "description": "Fast-paced catering for stalls, exhibitors, and visitors.",
+    "image": "https://images.unsplash.com/photo-1515168833906-d2a3b82b302a?q=80&w=2070&auto=format&fit=crop",
+    "size": "md:col-span-1",
+    "stats": {
+      "capacity": "500 - 20,000",
+      "style": "Food Stalls & Quick Service",
+      "staffRatio": "1:20"
+    },
+    "featured": false
+  },
+  {
+    "id": "cat_ind_011",
+    "slug": "festive-season-orders",
+    "title": "Festive & Bulk Orders",
+    "description": "Bulk mithai, snacks, and meals for Diwali, Eid, and other festivals.",
+    "image": "https://images.unsplash.com/photo-1604908554168-2f41f28f9c6d?q=80&w=2069&auto=format&fit=crop",
+    "size": "md:col-span-1",
+    "stats": {
+      "capacity": "100 - 50,000 units",
+      "style": "Packed Sweets & Meals",
+      "staffRatio": "1:50"
+    },
+    "featured": true
+  },
+  {
+    "id": "cat_ind_012",
+    "slug": "destination-weddings",
+    "title": "Destination Weddings",
+    "description": "End-to-end catering for weddings at resorts and remote locations.",
+    "image": "https://images.unsplash.com/photo-1503428593586-e225b39bddfe?q=80&w=2069&auto=format&fit=crop",
+    "size": "md:col-span-2",
+    "stats": {
+      "capacity": "100 - 600",
+      "style": "Multi-cuisine Luxury Buffet",
+      "staffRatio": "1:10"
+    },
+    "featured": true
+  }
+]

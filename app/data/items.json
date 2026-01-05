@@ -1,0 +1,200 @@
+[
+  {
+    "id": "item_ind_011",
+    "categoryId": "big-fat-indian-weddings",
+    "title": "Paneer Lababdar",
+    "description": "Chargrilled paneer cooked in a rich tomato-cashew gravy with butter.",
+    "image": "https://images.unsplash.com/photo-1645177628172-a94c1f96d2bb?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian", "Gluten-Free"],
+    "type": "Main Course",
+    "popular": true
+  },
+  {
+    "id": "item_ind_012",
+    "categoryId": "big-fat-indian-weddings",
+    "title": "Hyderabadi Dum Biryani",
+    "description": "Slow-cooked basmati rice layered with aromatic spices and tender meat.",
+    "image": "https://images.unsplash.com/photo-1626776876729-bab4368b93c5?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": false,
+    "dietary": ["Halal"],
+    "type": "Main Course",
+    "popular": true
+  },
+  {
+    "id": "item_ind_013",
+    "categoryId": "corporate-events",
+    "title": "Mini Rajma Chawal Cups",
+    "description": "Comfort food served in hygienic individual portions.",
+    "image": "https://images.unsplash.com/photo-1604908554027-7c6d38d4a11a?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Main Course",
+    "popular": true
+  },
+  {
+    "id": "item_ind_014",
+    "categoryId": "corporate-events",
+    "title": "Vegetable Hakka Noodles",
+    "description": "Indo-Chinese noodles tossed with seasonal vegetables.",
+    "image": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Main Course",
+    "popular": false
+  },
+  {
+    "id": "item_ind_015",
+    "categoryId": "house-parties",
+    "title": "Cheese Corn Balls",
+    "description": "Crispy fried snack with molten cheese and sweet corn filling.",
+    "image": "https://images.unsplash.com/photo-1625938146364-3a2f6b8d7d9b?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Starters",
+    "popular": true
+  },
+  {
+    "id": "item_ind_016",
+    "categoryId": "house-parties",
+    "title": "Chicken Malai Tikka",
+    "description": "Creamy cashew-marinated chicken grilled to perfection.",
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": false,
+    "dietary": ["Halal"],
+    "type": "Starters",
+    "popular": true
+  },
+  {
+    "id": "item_ind_017",
+    "categoryId": "religious-community-events",
+    "title": "Satvik Khichdi",
+    "description": "Light rice and lentil preparation cooked without onion or garlic.",
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian", "Satvik"],
+    "type": "Main Course",
+    "popular": true
+  },
+  {
+    "id": "item_ind_018",
+    "categoryId": "religious-community-events",
+    "title": "Poori Aloo Sabzi",
+    "description": "Classic festival meal served fresh for large gatherings.",
+    "image": "https://images.unsplash.com/photo-1626500155537-93690c24099b?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Main Course",
+    "popular": true
+  },
+  {
+    "id": "item_ind_019",
+    "categoryId": "luxury-private-dining",
+    "title": "Morel Mushroom Malai Kofta",
+    "description": "Exotic guchchi mushrooms in a luxurious creamy gravy.",
+    "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Main Course",
+    "popular": true
+  },
+  {
+    "id": "item_ind_020",
+    "categoryId": "luxury-private-dining",
+    "title": "Pan-Seared Sea Bass Curry",
+    "description": "Delicate sea bass in a coconut-based coastal curry.",
+    "image": "https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=2074&auto=format&fit=crop",
+    "isVeg": false,
+    "dietary": ["High-Protein"],
+    "type": "Main Course",
+    "popular": false
+  },
+  {
+    "id": "item_ind_021",
+    "categoryId": "industrial-canteens",
+    "title": "Sambar Rice",
+    "description": "Hearty South Indian rice and lentil preparation.",
+    "image": "https://images.unsplash.com/photo-1617191510800-25ad8c5cda33?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Main Course",
+    "popular": true
+  },
+  {
+    "id": "item_ind_022",
+    "categoryId": "industrial-canteens",
+    "title": "Chapati with Mixed Veg",
+    "description": "Daily staple meal for factory and office staff.",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Main Course",
+    "popular": true
+  },
+  {
+    "id": "item_ind_023",
+    "categoryId": "festive-season-orders",
+    "title": "Motichoor Ladoo",
+    "description": "Traditional festive sweet made with fine boondi and ghee.",
+    "image": "https://images.unsplash.com/photo-1601050690472-cedd11c9d2a2?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Sweets",
+    "popular": true
+  },
+  {
+    "id": "item_ind_024",
+    "categoryId": "festive-season-orders",
+    "title": "Dry Fruit Gujiya",
+    "description": "Crispy pastry filled with rich dry fruits and khoya.",
+    "image": "https://images.unsplash.com/photo-1604908554168-2f41f28f9c6d?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Sweets",
+    "popular": false
+  },
+  {
+    "id": "item_ind_025",
+    "categoryId": "destination-weddings",
+    "title": "Live Pasta & Risotto Counter",
+    "description": "Fresh pasta and risotto cooked live with custom sauces.",
+    "image": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Live Counter",
+    "popular": true
+  },
+  {
+    "id": "item_ind_026",
+    "categoryId": "destination-weddings",
+    "title": "Live Dosa & Uttapam Counter",
+    "description": "South Indian breakfast favorites served hot and fresh.",
+    "image": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Live Counter",
+    "popular": true
+  },
+  {
+    "id": "item_ind_027",
+    "categoryId": "corporate-events",
+    "title": "Assorted Tea-Time Snacks",
+    "description": "Samosa, kachori, and veg puffs for conferences.",
+    "image": "https://images.unsplash.com/photo-1513558111212-5850358bd3c7?q=80&w=2070&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegetarian"],
+    "type": "Snacks",
+    "popular": true
+  },
+  {
+    "id": "item_ind_028",
+    "categoryId": "house-parties",
+    "title": "Virgin Mojito",
+    "description": "Refreshing lime and mint cooler.",
+    "image": "https://images.unsplash.com/photo-1513558111212-5850358bd3c7?q=80&w=1974&auto=format&fit=crop",
+    "isVeg": true,
+    "dietary": ["Vegan", "Alcohol-Free"],
+    "type": "Beverages",
+    "popular": true
+  }
+]
